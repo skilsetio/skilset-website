@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Stack — Dashboard | Skilset</title>
+<meta name="description" content="Your Skilset dashboard - purchased skills, downloads, and update history.">
+<link rel="canonical" href="https://skilset.io/dashboard.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skilset">
+<meta property="og:title" content="Your Stack — Dashboard | Skilset">
+<meta property="og:description" content="Your Skilset dashboard - purchased skills, downloads, and update history.">
+<meta property="og:url" content="https://skilset.io/dashboard.html">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav"><div class="wrap nav-inner">
+  <a class="logo" href="index.html">
+    <svg width="30" height="30" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+      <rect x="8" y="24" width="28" height="9" rx="2.5" fill="#2A313C"/>
+      <rect x="8" y="16" width="28" height="9" rx="2.5" fill="#5A6472"/>
+      <rect x="8" y="8" width="28" height="9" rx="2.5" fill="#E8963F"/>
+    </svg>
+    Skilset
+  </a>
+  <button class="nav-toggle" aria-label="Menu">menu</button>
+  <ul class="nav-links">
+    <li><a href="index.html#categories">Skills</a></li>
+    <li><a href="index.html#how">How it works</a></li>
+    <li><a href="creators.html">For creators</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a class="btn btn-ghost" href="index.html#categories">Browse skills</a></li>
+  </ul>
+</div></nav>
+
+<!-- ================= LOGIN VIEW ================= -->
+<div id="login-view">
+  <div class="wrap">
+    <div class="auth-card" id="login-form">
+      <svg width="36" height="36" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+        <rect x="8" y="24" width="28" height="9" rx="2.5" fill="#C9CDC6"/>
+        <rect x="8" y="16" width="28" height="9" rx="2.5" fill="#5A6472"/>
+        <rect x="8" y="8" width="28" height="9" rx="2.5" fill="#E8963F"/>
+      </svg>
+      <h2>Sign in to your stack</h2>
+      <p class="hint">Your purchased skills, downloads, and update history live here. Dashboard login is separate from your Gumroad account.</p>
+      <div class="field">
+        <label for="email">email</label>
+        <input type="email" id="email" autocomplete="email" placeholder="you@example.com">
+      </div>
+      <div class="field">
+        <label for="password">password</label>
+        <input type="password" id="password" autocomplete="current-password" placeholder="••••••••">
+      </div>
+      <button class="btn btn-primary" id="login-btn" style="width:100%;">Sign in</button>
+      <p class="auth-note">demo mode: any email signs in — no account is created and nothing is stored on a server. Production auth plugs in here.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ================= DASHBOARD VIEW ================= -->
+<div id="dash-view" class="hidden">
+  <div class="wrap">
+    <div class="dash-head">
+      <div>
+        <span class="mono-label">Your stack</span>
+        <h2 style="margin-top:2px;">Skills library</h2>
+        <p class="who" style="margin-top:6px;">signed in as <span id="dash-email" style="color:var(--text-hi);"></span></p>
+      </div>
+      <button class="btn btn-ghost" id="logout-btn">Sign out</button>
+    </div>
+
+    <section style="padding:24px 0 64px;">
+      <div id="skill-list"></div>
+
+      <div class="callout" style="margin-top:36px;">
+        <p><b>Updates are automatic.</b> When a creator posts new content, it rolls into the next version of their skill. New versions appear here with a changelog, and you'll get an email the moment one lands. Every skill includes two versions per release — one for Claude Code, one for uploading to Claude.ai — and equivalents for ChatGPT and Gemini.</p>
+      </div>
+
+      <div class="panel" style="margin-top:28px;max-width:720px;">
+        <span class="mono-label">60-second install</span>
+        <ul class="checklist">
+          <li>Download the version for your AI above</li>
+          <li>Claude.ai: create a project, add the file to project knowledge</li>
+          <li>Claude Code: drop the file into your skills folder</li>
+          <li>Type the trigger — like @CreatorName — and ask anything</li>
+        </ul>
+        <div class="btn-row" style="margin-top:20px;">
+          <a class="btn btn-ghost" href="install-guide.pdf" download>Full install guide (PDF)</a>
+        </div>
+      </div>
+
+      <div class="btn-row" style="margin-top:36px;">
+        <a class="btn btn-primary" href="index.html#categories">Add another expert</a>
+      </div>
+    </section>
+  </div>
+</div>
+
+<footer><div class="wrap foot-inner">
+  <span class="mono">skilset · your favorite experts, on call 24/7 · © 2026</span>
+  <ul class="foot-links">
+    <li><a href="index.html#categories">Skills</a></li>
+    <li><a href="creators.html">For creators</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+  </ul>
+</div></footer>
+
+<script src="app.js"></script>
+</body>
+</html>

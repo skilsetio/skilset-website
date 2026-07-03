@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skilset — Your favorite experts. On call, 24/7.</title>
+<meta name="description" content="Skills built from your favorite YouTube creators' expertise. Load one into Claude, ChatGPT, or Gemini and ask like you'd ask them.">
+<link rel="canonical" href="https://skilset.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skilset">
+<meta property="og:title" content="Skilset — Your favorite experts. On call, 24/7.">
+<meta property="og:description" content="Skills built from your favorite YouTube creators' expertise. Load one into Claude, ChatGPT, or Gemini and ask like you'd ask them.">
+<meta property="og:url" content="https://skilset.io/">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-inner">
+  <a class="logo" href="index.html"><svg width="30" height="30" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+      <rect x="8" y="24" width="28" height="9" rx="2.5" fill="#2A313C"/>
+      <rect x="8" y="16" width="28" height="9" rx="2.5" fill="#5A6472"/>
+      <rect x="8" y="8" width="28" height="9" rx="2.5" fill="#E8963F"/>
+    </svg>Skilset</a>
+  <button class="nav-toggle" aria-label="Menu">menu</button>
+  <ul class="nav-links">
+    <li><a href="index.html#categories">Skills</a></li>
+    <li><a href="index.html#how">How it works</a></li>
+    <li><a href="creators.html">For creators</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a class="btn btn-ghost" href="index.html#categories">Browse skills</a></li>
+  </ul>
+</div></nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero"><div class="wrap">
+  <div class="grid-2" style="align-items:center;gap:48px;">
+    <div>
+      <span class="mono-label">Skills built from real creators</span>
+      <h1>Your favorite experts.<br>On call, 24/7.</h1>
+      <p class="lede" style="margin:22px 0 30px;">A Skilset skill is a creator's entire body of knowledge, built into something your AI can use. Load it once, then ask your questions the way you'd ask them — and get answers that think like they do.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#categories">Browse skills</a>
+      </div>
+    </div>
+    <div class="demo-card">
+      <div class="demo-head"><span>claude · auto skill loaded</span><span>live demo</span></div>
+      <div class="demo-body">
+        <div class="demo-q" id="demo-q"></div>
+        <div class="demo-a" id="demo-a"><b>Stop driving on them — grinding means metal-on-metal.</b> Pull a wheel and check pad thickness through the caliper. Under 3mm? Pads and probably rotors. One side only? Likely a seized slide pin — a $5 fix, not $400. This is a 2-hour driveway job. Want the parts list?</div>
+      </div>
+    </div>
+  </div>
+</div></header>
+
+<!-- ================= CATEGORIES ================= -->
+<section class="hairline-top" id="categories"><div class="wrap">
+  <span class="mono-label">Browse by category</span>
+  <h2>Ten categories. Two kinds of skills.</h2>
+  <p class="body" style="margin-top:10px;">Creator skills are built with a named expert, from their actual content. Skilset skills are built by us from established methods and the best books on each subject — no single expert attached. Every category is a growing roster.</p>
+
+  <h3 style="margin-top:40px;">Creator skills</h3>
+  <p class="body" style="margin-top:6px;color:var(--text-lo);">Built with the expert. Answers in their approach, with their name on it.</p>
+  <div class="grid-3" style="margin-top:20px;">
+    <a class="cat-card" href="categories/auto.html">
+      <div class="cc-top"><span class="mono-label" style="margin:0;">category</span><span class="cc-count">Experts coming soon</span></div>
+      <h3>Auto &amp; Mechanics</h3>
+      <p>Diagnose problems, fix them yourself, and know when a shop quote is fair.</p>
+      <span class="cc-link">browse creators →</span>
+    </a>
+    <a class="cat-card" href="categories/real-estate.html">
+      <div class="cc-top"><span class="mono-label" style="margin:0;">category</span><span class="cc-count">Experts coming soon</span></div>
+      <h3>Real Estate</h3>
+      <p>Creative finance, deal analysis, and the conversations that close.</p>
+      <span class="cc-link">browse creators →</span>
+    </a>
+    <a class="cat-card" href="categories/fitness.html">
+      <div class="cc-top"><span class="mono-label" style="margin:0;">category</span><span class="cc-count">Experts coming soon</span></div>
+      <h3>Fitness &amp; Nutrition</h3>
+      <p>Training, programming, and nutrition that follows the evidence.</p>
+      <span class="cc-link">browse creators →</span>
+    </a>
+    <a class="cat-card" href="categories/cooking.html">
+      <div class="cc-top"><span class="mono-label" style="margin:0;">category</span><span class="cc-count">Experts coming soon</span></div>
+      <h3>Cooking &amp; Food</h3>
+      <p>Technique-first cooking — understand why, substitute freely, rescue anything.</p>
+      <span class="cc-link">browse creators →</span>
+    </a>
+    <a class="cat-card" href="categories/home-improvement.html">
+      <div class="cc-top"><span class="mono-label" style="margin:0;">category</span><span class="cc-count">Experts coming soon</span></div>
+      <h3>Home Improvement</h3>
+      <p>Renovate in the right order, to code, without the expensive mistakes.</p>
+      <span class="cc-link">browse creators →</span>
+    </a>
+    <a class="cat-card" href="categories/business.html">
+      <div class="cc-top"><span class="mono-label" style="margin:0;">category</span><span class="cc-count">Experts coming soon</span></div>
+      <h3>Entrepreneurship</h3>
+      <p>Offers, sales, and scaling — frameworks from operators, not theorists.</p>
+      <span class="cc-link">browse creators →</span>
+    </a>
+  </div>
+
+  <h3 style="margin-top:48px;">Skilset skills</h3>
+  <p class="body" style="margin-top:6px;color:var(--text-lo);">Built by Skilset from established methods and the best books on each subject.</p>
+  <div class="grid-2" style="margin-top:20px;">
+    <a class="cat-card" href="categories/marketing.html">
+      <div class="cc-top"><span class="mono-label" style="margin:0;">category</span><span class="cc-count">First skills coming soon</span></div>
+      <h3>Marketing &amp; Growth</h3>
+      <p>SEO, ads, social, email, and brand — get found and get customers.</p>
+      <span class="cc-link">browse skills →</span>
+    </a>
+    <a class="cat-card" href="categories/writing.html">
+      <div class="cc-top"><span class="mono-label" style="margin:0;">category</span><span class="cc-count">First skills coming soon</span></div>
+      <h3>Writing &amp; Content</h3>
+      <p>Copywriting, scripts, blogs, and storytelling that make people act.</p>
+      <span class="cc-link">browse skills →</span>
+    </a>
+    <a class="cat-card" href="categories/business-ops.html">
+      <div class="cc-top"><span class="mono-label" style="margin:0;">category</span><span class="cc-count">First skills coming soon</span></div>
+      <h3>Business &amp; Productivity</h3>
+      <p>Operations, hiring, meetings, and planning that hold up under load.</p>
+      <span class="cc-link">browse skills →</span>
+    </a>
+    <a class="cat-card" href="categories/sales.html">
+      <div class="cc-top"><span class="mono-label" style="margin:0;">category</span><span class="cc-count">First skills coming soon</span></div>
+      <h3>Sales &amp; Communication</h3>
+      <p>Outreach, negotiation, and presentations that close.</p>
+      <span class="cc-link">browse skills →</span>
+    </a>
+  </div>
+</div></section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="hairline-top" id="how"><div class="wrap">
+  <span class="mono-label">How it works</span>
+  <h2>Sixty seconds from purchase to first answer.</h2>
+  <div class="grid-3" style="margin-top:36px;">
+    <div class="step"><span class="mono-label">step: 1</span><h3>Buy a skill</h3><p>One price, yours forever — including every update as the creator posts new content.</p></div>
+    <div class="step"><span class="mono-label">step: 2</span><h3>Load it into your AI</h3><p>Works with Claude, ChatGPT, and Google Gemini. The included install guide takes about 60 seconds.</p></div>
+    <div class="step"><span class="mono-label">step: 3</span><h3>Type @CreatorName</h3><p>Ask anything. First names and natural phrasing work too — the skill routes your question to the right expertise automatically.</p></div>
+  </div>
+</div></section>
+
+<!-- ================= PHOTO UPLOAD ================= -->
+<section class="hairline-top"><div class="wrap">
+  <div class="grid-2" style="align-items:center;">
+    <div>
+      <span class="mono-label">Show, don't describe</span>
+      <h2>Upload a photo. Get expert eyes on it.</h2>
+      <p class="body" style="margin-top:14px;">Snap your brake pads, your engine bay, your half-finished bathroom, your dinner that went sideways. The skill applies the creator's diagnostic approach to what it sees — your actual situation, not a hypothetical.</p>
+    </div>
+    <div class="fm" style="align-self:center;"><span class="dash">---</span>
+<span class="k">you upload:</span> a photo of the problem
+<span class="k">the skill applies:</span> the creator's checks, in order
+<span class="k">you get:</span> what it is, what to do, what it costs
+<span class="dash">---</span></div>
+  </div>
+</div></section>
+
+<!-- ================= PLATFORMS ================= -->
+<section class="hairline-top"><div class="wrap">
+  <span class="mono-label">Open standard</span>
+  <h2>Works where you already work.</h2>
+  <p class="body" style="margin-top:12px;">Skills aren't locked to one app. Load them into <strong style="color:var(--text-hi)">Claude, ChatGPT, or Google Gemini</strong> — any AI that supports skill files. Every purchase includes versions for each, and your dashboard always has the latest.</p>
+  <div class="callout" style="margin-top:26px;">
+    <p><b>Coming soon:</b> voice responses in the creator's actual voice (creator opt-in), and multi-creator skills — two experts answering the same question side by side.</p>
+  </div>
+</div></section>
+
+<!-- ================= CREATOR PITCH ================= -->
+<section class="hairline-top"><div class="wrap">
+  <span class="mono-label">For creators</span>
+  <h2>Your audience, talking to your expertise.</h2>
+  <p class="body" style="margin-top:14px;">Imagine your audience could have a conversation with your expertise anytime they needed it — not a chatbot, not a FAQ page, but an AI that thinks through problems the way you do, using your actual frameworks and your real approach. That's what we build. You approve everything, and you earn on every sale.</p>
+  <div class="btn-row" style="margin-top:26px;">
+    <a class="btn btn-primary" href="creators.html">Become a Skilset creator</a>
+  </div>
+</div></section>
+
+<!-- ================= FAQ ================= -->
+<section class="hairline-top"><div class="wrap">
+  <span class="mono-label">FAQ</span>
+  <h2>Straight answers</h2>
+  <div style="margin-top:28px;">
+    <details><summary>What exactly am I buying?</summary><p>A skill file built from hundreds of hours of a creator's content. You download it, load it into your AI, and it's yours — single-user license, every future update included.</p></details>
+    <details><summary>Is this just AI summarizing their videos?</summary><p>No. Summaries lose the method. Skills keep it: the creator's rules, decision order, and judgment calls — built so the AI reasons with them instead of reciting generic advice.</p></details>
+    <details><summary>Which AI do I need?</summary><p>Claude, ChatGPT, or Google Gemini — free tiers work. Each purchase includes the right file version for each, plus a 60-second install guide.</p></details>
+    <details><summary>Do the creators approve this?</summary><p>Yes. Every skill is a revenue-share partnership. Creators review and approve their skill before it ships, and earn on every sale.</p></details>
+    <details><summary>What happens when the creator posts new videos?</summary><p>The skill updates. New versions appear on your dashboard with a changelog, and you get an email when an update lands.</p></details>
+  </div>
+</div></section>
+
+<footer><div class="wrap foot-inner">
+  <span class="mono">skilset · your favorite experts, on call 24/7 · © 2026</span>
+  <ul class="foot-links">
+    <li><a href="index.html#categories">Skills</a></li>
+    <li><a href="creators.html">For creators</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+  </ul>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>
